@@ -1,0 +1,6 @@
+[submodule "themes/PaperMod"]
+	path = themes/PaperMod
+	url = https://github.com/adityatelange/hugo-PaperMod
+[submodule "myblog/themes/PaperMod"]
+	path = myblog/themes/PaperMod
+	url = https://github.com/adityatelange/hugo-PaperMod
